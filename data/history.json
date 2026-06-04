@@ -1,0 +1,102 @@
+[
+  {
+    "command": "how are you",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:32:45"
+  },
+  {
+    "command": "help me",
+    "response": "You can say or type commands like: hello, who are you, open google, search for Python tutorial, play coding music, take note meeting at 5 PM, show notes, add task complete resume, show tasks, what time is it, show gallery, count photos, or clear chat.",
+    "time": "23:33:53"
+  },
+  {
+    "command": "actualy i want you to speak ",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:34:25"
+  },
+  {
+    "command": "open google",
+    "response": "Opened google in your browser.",
+    "time": "23:36:47"
+  },
+  {
+    "command": "open google andsearch hello english song ",
+    "response": "Opened google andsearch hello english song in your browser.",
+    "time": "23:37:22"
+  },
+  {
+    "command": "hello how r u",
+    "response": "Voice command recognized.",
+    "time": "23:45:42"
+  },
+  {
+    "command": "hello how r u",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:45:42"
+  },
+  {
+    "command": "hi this is a basic command hello hello",
+    "response": "Voice command recognized.",
+    "time": "23:46:03"
+  },
+  {
+    "command": "hi this is a basic command hello hello",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:46:03"
+  },
+  {
+    "command": "hi what's your name can you tell me",
+    "response": "Voice command recognized.",
+    "time": "23:46:20"
+  },
+  {
+    "command": "hi what's your name can you tell me",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:46:20"
+  },
+  {
+    "command": "hi what's your name can you tell me",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:48:38"
+  },
+  {
+    "command": "hi what's your name can you tell me",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:48:48"
+  },
+  {
+    "command": "hi what's your name can you tell me",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "23:48:49"
+  },
+  {
+    "command": "hi what is your name can you tell me",
+    "response": "My name is Aarav. I am your bilingual AI Voice Assistant.",
+    "time": "23:57:44"
+  },
+  {
+    "command": "my name is Kalpana",
+    "response": "Got it. I will remember your name as Kalpana.",
+    "time": "23:58:30"
+  },
+  {
+    "command": "namaste kaise ho",
+    "response": "Main badhiya hoon, Kalpana. Aap bataiye, aaj main aapki kis kaam mein help karun?",
+    "time": "23:58:33"
+  },
+  {
+    "command": "what is my name",
+    "response": "Yes, I remember. Your name is Kalpana.",
+    "time": "23:58:56"
+  },
+  {
+    "command": "voice is audible or not",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "00:00:46"
+  },
+  {
+    "command": "can you play a music for me",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "00:01:10"
+  }
+]

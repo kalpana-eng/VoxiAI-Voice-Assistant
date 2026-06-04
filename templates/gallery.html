@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell gallery-page">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Gallery</p>
+        <h1>Photo Gallery</h1>
+        <p class="subtle">Upload photos and view them in your assistant gallery.</p>
+      </div>
+      <a class="ghost-button" href="/">Back to Assistant</a>
+    </header>
+
+    <section class="card gallery-grid" id="galleryGrid">
+      <p>Loading images...</p>
+    </section>
+  </div>
+
+  <script>
+    const galleryGrid = document.getElementById('galleryGrid');
+    const photos = ['placeholder'];
+    function loadGallery() {
+      fetch('/static/uploads/photos/')
+        .then(() => {
+          galleryGrid.innerHTML = '<p>Photos are stored in static/uploads/photos/.</p>';
+        })
+        .catch(() => {
+          galleryGrid.innerHTML = '<p>No photos found yet. Upload one from the assistant page.</p>';
+        });
+    }
+    loadGallery();
+  </script>
+</body>
+</html>

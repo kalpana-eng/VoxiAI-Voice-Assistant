@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Voice Assistant</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Personal AI Assistant - 2025</p>
+        <h1>AI Voice Assistant</h1>
+        <p class="subtle">Talk to your assistant, hear spoken answers, open websites, save notes, manage tasks, and control quick workflows from one clean dashboard.</p>
+      </div>
+      <button id="themeToggle" class="ghost-button" type="button">🌙 Dark Mode</button>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="panel hero-panel">
+        <div class="assistant-card">
+          <div class="assistant-orb" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div>
+            <h2>Male Voice Assistant</h2>
+            <p id="statusText">Ready</p>
+            <div class="status-pill" id="statusPill">Ready</div>
+          </div>
+        </div>
+        <div class="voice-zone">
+          <button id="voiceBtn" class="mic-button" type="button" aria-label="Start voice command">🎙️</button>
+          <p class="helper-text">Click the microphone, speak your command, and the assistant will answer out loud.</p>
+          <div class="voice-output-row">
+            <button id="voiceOutputToggle" class="chip active" type="button">Voice Output On</button>
+            <span id="voiceName" class="voice-name">Finding male voice...</span>
+          </div>
+        </div>
+
+        <div class="command-row">
+          <input id="commandInput" type="text" placeholder="Type a command like: open youtube, play coding music, take note..." />
+          <button id="sendBtn" class="primary-button" type="button">Send</button>
+        </div>
+
+        <div class="quick-actions">
+          <button class="chip" data-command="help me">Help</button>
+          <button class="chip" data-command="play coding music">Play Music</button>
+          <button class="chip" data-command="take note meeting at 5 PM">Take Note</button>
+          <button class="chip" data-command="show tasks">Show Tasks</button>
+          <button class="chip" data-command="show gallery">Open Gallery</button>
+          <button class="chip" data-command="clear chat">Clear Chat</button>
+        </div>
+
+        <section class="card">
+          <div class="card-title-row">
+            <h3>Live Conversation</h3>
+            <span class="mini-status">Speaks replies</span>
+          </div>
+          <div id="chatBox" class="chat-box"></div>
+        </section>
+      </section>
+
+      <aside class="panel side-panel">
+        <section class="card assistant-summary">
+          <h3>Assistant Mode</h3>
+          <div class="mode-grid">
+            <div>
+              <span>Input</span>
+              <strong>Voice + Text</strong>
+            </div>
+            <div>
+              <span>Output</span>
+              <strong>Male Voice</strong>
+            </div>
+            <div>
+              <span>Status</span>
+              <strong>Ready</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Recent Commands</h3>
+          <ul id="historyList" class="history-list"></ul>
+        </section>
+
+        <section class="card">
+          <h3>Photo Gallery</h3>
+          <form id="photoForm" class="upload-box" enctype="multipart/form-data">
+            <input type="file" id="photoInput" name="photo" accept="image/*" />
+            <button class="primary-button" type="submit">Upload Photo</button>
+          </form>
+          <a class="ghost-link" href="/gallery">Open full gallery</a>
+        </section>
+
+        <section class="card">
+          <h3>Command Suggestions</h3>
+          <ul class="suggestions">
+            <li>hello how are you</li>
+            <li>remember my name is Kalpana</li>
+            <li>what is my name</li>
+            <li>namaste kaise ho</li>
+            <li>open google</li>
+            <li>search for Python tutorial</li>
+            <li>show notes</li>
+            <li>what time is it</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
