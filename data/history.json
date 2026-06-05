@@ -1,25 +1,5 @@
 [
   {
-    "command": "how are you",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:32:45"
-  },
-  {
-    "command": "help me",
-    "response": "You can say or type commands like: hello, who are you, open google, search for Python tutorial, play coding music, take note meeting at 5 PM, show notes, add task complete resume, show tasks, what time is it, show gallery, count photos, or clear chat.",
-    "time": "23:33:53"
-  },
-  {
-    "command": "actualy i want you to speak ",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:34:25"
-  },
-  {
-    "command": "open google",
-    "response": "Opened google in your browser.",
-    "time": "23:36:47"
-  },
-  {
     "command": "open google andsearch hello english song ",
     "response": "Opened google andsearch hello english song in your browser.",
     "time": "23:37:22"
@@ -98,5 +78,25 @@
     "command": "can you play a music for me",
     "response": "I am not sure how to help with that yet. Try a different command.",
     "time": "00:01:10"
+  },
+  {
+    "command": "hello",
+    "response": "Hello Kalpana. I am Aarav, your AI Voice Assistant. How can I help you today?",
+    "time": "09:49:45"
+  },
+  {
+    "command": "are oohk ",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "09:49:58"
+  },
+  {
+    "command": "play the nedhe nedhe song for me ",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "09:50:17"
+  },
+  {
+    "command": "play the music  nedhe nedhe ",
+    "response": "I am not sure how to help with that yet. Try a different command.",
+    "time": "09:50:43"
   }
 ]
