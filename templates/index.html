@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Voice Assistant</title>
+  <title>VoxiAI</title>
   <link rel="stylesheet" href="/static/css/style.css" />
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
       <div>
-        <p class="eyebrow">Personal AI Assistant - 2025</p>
-        <h1>AI Voice Assistant</h1>
-        <p class="subtle">Talk to your assistant, hear spoken answers, open websites, save notes, manage tasks, and control quick workflows from one clean dashboard.</p>
+        <p class="eyebrow">Personal AI Assistant - 2026</p>
+        <h1>VoxiAI</h1>
+        <p class="subtle">Talk naturally, hear spoken answers, play music, open websites, save notes, manage tasks, and continue hands-free from one clean dashboard.</p>
       </div>
-      <button id="themeToggle" class="ghost-button" type="button">🌙 Dark Mode</button>
+      <button id="themeToggle" class="ghost-button" type="button">Dark Mode</button>
     </header>
 
     <main class="dashboard-grid">
@@ -26,30 +26,33 @@
             <span></span>
           </div>
           <div>
-            <h2>Male Voice Assistant</h2>
+            <h2>VoxiAI Assistant</h2>
             <p id="statusText">Ready</p>
             <div class="status-pill" id="statusPill">Ready</div>
           </div>
         </div>
+
         <div class="voice-zone">
-          <button id="voiceBtn" class="mic-button" type="button" aria-label="Start voice command">🎙️</button>
-          <p class="helper-text">Click the microphone, speak your command, and the assistant will answer out loud.</p>
+          <button id="voiceBtn" class="mic-button" type="button" aria-label="Start one voice command">Mic</button>
+          <p class="helper-text">Use the mic once, or turn on continuous listening for hands-free conversation.</p>
           <div class="voice-output-row">
+            <button id="continuousToggle" class="chip" type="button">Continuous Listening: OFF</button>
+            <button id="stopListeningBtn" class="chip danger" type="button">Stop Listening</button>
             <button id="voiceOutputToggle" class="chip active" type="button">Voice Output On</button>
-            <span id="voiceName" class="voice-name">Finding male voice...</span>
+            <span id="voiceName" class="voice-name">Finding voice...</span>
           </div>
         </div>
 
         <div class="command-row">
-          <input id="commandInput" type="text" placeholder="Type a command like: open youtube, play coding music, take note..." />
+          <input id="commandInput" type="text" placeholder="Try: play the nedhe nedhe song, please open google, save note meeting at 5 PM..." />
           <button id="sendBtn" class="primary-button" type="button">Send</button>
         </div>
 
         <div class="quick-actions">
           <button class="chip" data-command="help me">Help</button>
-          <button class="chip" data-command="play coding music">Play Music</button>
-          <button class="chip" data-command="take note meeting at 5 PM">Take Note</button>
-          <button class="chip" data-command="show tasks">Show Tasks</button>
+          <button class="chip" data-command="can you play coding music for me">Play Music</button>
+          <button class="chip" data-command="save note meeting at 5 PM">Take Note</button>
+          <button class="chip" data-command="show my tasks">Show Tasks</button>
           <button class="chip" data-command="show gallery">Open Gallery</button>
           <button class="chip" data-command="clear chat">Clear Chat</button>
         </div>
@@ -59,6 +62,7 @@
             <h3>Live Conversation</h3>
             <span class="mini-status">Speaks replies</span>
           </div>
+          <div id="typingIndicator" class="typing-indicator" hidden>VoxiAI is thinking...</div>
           <div id="chatBox" class="chat-box"></div>
         </section>
       </section>
@@ -73,7 +77,7 @@
             </div>
             <div>
               <span>Output</span>
-              <strong>Male Voice</strong>
+              <strong>Natural Voice</strong>
             </div>
             <div>
               <span>Status</span>
@@ -103,8 +107,8 @@
             <li>remember my name is Kalpana</li>
             <li>what is my name</li>
             <li>namaste kaise ho</li>
-            <li>open google</li>
-            <li>search for Python tutorial</li>
+            <li>play nedhe nedhe on youtube</li>
+            <li>search web for Python tutorial</li>
             <li>show notes</li>
             <li>what time is it</li>
           </ul>

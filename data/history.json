@@ -1,85 +1,5 @@
 [
   {
-    "command": "open google andsearch hello english song ",
-    "response": "Opened google andsearch hello english song in your browser.",
-    "time": "23:37:22"
-  },
-  {
-    "command": "hello how r u",
-    "response": "Voice command recognized.",
-    "time": "23:45:42"
-  },
-  {
-    "command": "hello how r u",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:45:42"
-  },
-  {
-    "command": "hi this is a basic command hello hello",
-    "response": "Voice command recognized.",
-    "time": "23:46:03"
-  },
-  {
-    "command": "hi this is a basic command hello hello",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:46:03"
-  },
-  {
-    "command": "hi what's your name can you tell me",
-    "response": "Voice command recognized.",
-    "time": "23:46:20"
-  },
-  {
-    "command": "hi what's your name can you tell me",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:46:20"
-  },
-  {
-    "command": "hi what's your name can you tell me",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:48:38"
-  },
-  {
-    "command": "hi what's your name can you tell me",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:48:48"
-  },
-  {
-    "command": "hi what's your name can you tell me",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "23:48:49"
-  },
-  {
-    "command": "hi what is your name can you tell me",
-    "response": "My name is Aarav. I am your bilingual AI Voice Assistant.",
-    "time": "23:57:44"
-  },
-  {
-    "command": "my name is Kalpana",
-    "response": "Got it. I will remember your name as Kalpana.",
-    "time": "23:58:30"
-  },
-  {
-    "command": "namaste kaise ho",
-    "response": "Main badhiya hoon, Kalpana. Aap bataiye, aaj main aapki kis kaam mein help karun?",
-    "time": "23:58:33"
-  },
-  {
-    "command": "what is my name",
-    "response": "Yes, I remember. Your name is Kalpana.",
-    "time": "23:58:56"
-  },
-  {
-    "command": "voice is audible or not",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "00:00:46"
-  },
-  {
-    "command": "can you play a music for me",
-    "response": "I am not sure how to help with that yet. Try a different command.",
-    "time": "00:01:10"
-  },
-  {
     "command": "hello",
     "response": "Hello Kalpana. I am Aarav, your AI Voice Assistant. How can I help you today?",
     "time": "09:49:45"
@@ -98,5 +18,135 @@
     "command": "play the music  nedhe nedhe ",
     "response": "I am not sure how to help with that yet. Try a different command.",
     "time": "09:50:43"
+  },
+  {
+    "command": "hello",
+    "response": "Hello Kalpana, I am VoxiAI, your personal AI voice assistant. How can I help you today?",
+    "time": "14:12:53"
+  },
+  {
+    "command": "to can you play the song nede nede",
+    "response": "Sure, playing Nede Nede on YouTube.",
+    "time": "14:13:46"
+  },
+  {
+    "command": "can you play the Hello song lyrics on",
+    "response": "Hello Kalpana, I am VoxiAI, your personal AI voice assistant. How can I help you today?",
+    "time": "14:15:11"
+  },
+  {
+    "command": "Google just do it immediate",
+    "response": "Searching Google for just do it immediate.",
+    "time": "14:15:49"
+  },
+  {
+    "command": "hear me wise",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:17:06"
+  },
+  {
+    "command": "thank you to you",
+    "response": "You are welcome, Kalpana. I am happy to help.",
+    "time": "14:17:20"
+  },
+  {
+    "command": "calculate 2 + 2",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:17:33"
+  },
+  {
+    "command": "Can you perform mathematics",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:17:44"
+  },
+  {
+    "command": "Can you perform mathematics",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:17:56"
+  },
+  {
+    "command": "name just tell me what's your name",
+    "response": "My name is VoxiAI. I am your personal AI voice assistant.",
+    "time": "14:18:10"
+  },
+  {
+    "command": "about yourself how you building how you build",
+    "response": "My name is VoxiAI. I am a natural, bilingual AI voice assistant built as a Flask-based personal project. I can speak with you, remember your name, open websites, search the web, save notes, manage tasks, play music on YouTube, answer simple questions, and help with daily commands.",
+    "time": "14:18:27"
+  },
+  {
+    "command": "what is 2 + 2 2 + 2",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:19:04"
+  },
+  {
+    "command": "you can perform the daily task and I am asking about Mathematics can you take",
+    "response": "Got it. I will remember your name as Asking About Mathematics Take.",
+    "time": "14:19:19"
+  },
+  {
+    "command": "can you tell me how can I help myself to get job",
+    "response": "I can play songs, open websites, search the web, take notes, manage tasks, show photos, tell time and date, and answer basic questions. Try: play nedhe nedhe song, open YouTube, search Python tutorial, take note meeting at 5 PM, add task complete resume, show tasks, or open gallery.",
+    "time": "14:19:40"
+  },
+  {
+    "command": "floor.com",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:20:02"
+  },
+  {
+    "command": "the website resume flute com",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:20:17"
+  },
+  {
+    "command": "Search Python tutorial",
+    "response": "Searching Google for python tutorial.",
+    "time": "14:20:27"
+  },
+  {
+    "command": "Show tasks",
+    "response": "No tasks yet.",
+    "time": "14:20:35"
+  },
+  {
+    "command": "just tell me what is the process of your tas",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:20:48"
+  },
+  {
+    "command": "Aane De song",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:21:10"
+  },
+  {
+    "command": "the meaning of good good good good",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:21:44"
+  },
+  {
+    "command": "can you tell me the time what is time right now",
+    "response": "The current time is 02:21 PM.",
+    "time": "14:21:59"
+  },
+  {
+    "command": "you belong",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:22:09"
+  },
+  {
+    "command": "owner name who built you",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:22:43"
+  },
+  {
+    "command": "what task you can do",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:22:56"
+  },
+  {
+    "command": "slower",
+    "response": "I did not fully understand that. You can ask me to play music, open a website, search Google, take notes, show tasks, or open the gallery.",
+    "time": "14:23:27"
   }
 ]

@@ -1,12 +1,13 @@
-"""Flask application entry point for the AI Voice Assistant Web App."""
+"""Flask application entry point for VoxiAI."""
 
 import os
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, jsonify, render_template, request, session
 
 from command_processor import add_history, get_history, process_command
 from speech_engine import listen_from_microphone, speak_text
 
 app = Flask(__name__)
+app.secret_key = os.environ.get("VOXIAI_SECRET_KEY", "voxiai-dev-secret-key")
 
 
 @app.route("/")
@@ -28,7 +29,7 @@ def projects():
 def api_command():
     payload = request.get_json(silent=True) or {}
     command = payload.get("command", "")
-    result = process_command(command)
+    result = process_command(command, session)
     return jsonify(result)
 
 
@@ -49,6 +50,18 @@ def api_speak():
 @app.route("/api/history", methods=["GET"])
 def api_history():
     return jsonify({"history": get_history()})
+
+
+@app.route("/api/photos", methods=["GET"])
+def api_photos():
+    photo_dir = os.path.join(app.root_path, "static", "uploads", "photos")
+    os.makedirs(photo_dir, exist_ok=True)
+    photos = [
+        {"name": name, "path": f"/static/uploads/photos/{name}"}
+        for name in os.listdir(photo_dir)
+        if os.path.isfile(os.path.join(photo_dir, name))
+    ]
+    return jsonify({"photos": photos})
 
 
 @app.route("/api/upload-photo", methods=["POST"])

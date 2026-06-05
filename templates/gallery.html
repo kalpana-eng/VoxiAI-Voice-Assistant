@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Photo Gallery</title>
+  <title>VoxiAI Gallery</title>
   <link rel="stylesheet" href="/static/css/style.css" />
 </head>
 <body>
   <div class="app-shell gallery-page">
     <header class="topbar">
       <div>
-        <p class="eyebrow">Gallery</p>
+        <p class="eyebrow">VoxiAI Gallery</p>
         <h1>Photo Gallery</h1>
-        <p class="subtle">Upload photos and view them in your assistant gallery.</p>
+        <p class="subtle">View photos saved through your VoxiAI dashboard.</p>
       </div>
-      <a class="ghost-button" href="/">Back to Assistant</a>
+      <a class="ghost-button" href="/">Back to VoxiAI</a>
     </header>
 
     <section class="card gallery-grid" id="galleryGrid">
@@ -24,16 +24,29 @@
 
   <script>
     const galleryGrid = document.getElementById('galleryGrid');
-    const photos = ['placeholder'];
-    function loadGallery() {
-      fetch('/static/uploads/photos/')
-        .then(() => {
-          galleryGrid.innerHTML = '<p>Photos are stored in static/uploads/photos/.</p>';
-        })
-        .catch(() => {
-          galleryGrid.innerHTML = '<p>No photos found yet. Upload one from the assistant page.</p>';
-        });
+
+    async function loadGallery() {
+      try {
+        const res = await fetch('/api/photos');
+        const data = await res.json();
+        const photos = data.photos || [];
+
+        if (!photos.length) {
+          galleryGrid.innerHTML = '<p>No photos found yet. Upload one from the VoxiAI page.</p>';
+          return;
+        }
+
+        galleryGrid.innerHTML = photos.map(photo => `
+          <article class="photo-card">
+            <img src="${photo.path}" alt="${photo.name}" />
+            <p>${photo.name}</p>
+          </article>
+        `).join('');
+      } catch (error) {
+        galleryGrid.innerHTML = '<p>Gallery could not load right now.</p>';
+      }
     }
+
     loadGallery();
   </script>
 </body>
